@@ -1,6 +1,6 @@
 # Squishy Block — Privacy Policy
 
-**Effective date:** 24 November 2026
+**Effective date:** 1 December 2026
 **Developer:** Veldenix
 **Contact:** [vgame@veldenix.com](mailto:vgame@veldenix.com)
 
@@ -10,6 +10,7 @@ This policy explains how the mobile game **Squishy Block** ("the game") handles 
 
 - The game has **no accounts, no sign-in and no chat**. We (Veldenix) do not run servers for the game and do not collect, receive or sell your personal information.
 - Your progress and settings are **stored only on your device**.
+- The game uses **Google Analytics for Firebase** to understand, in aggregate, how the game is played (for example how many runs are played and whether the tutorial is finished). It does not identify you personally.
 - The game shows **ads from Google AdMob**. Google may collect device and usage information to show, measure and protect ads, as described below and in Google's own privacy policy.
 - Ads are only requested after the ad privacy choices required in your region have been collected, and you can change those choices at any time in **Settings › Privacy Options** (shown where the rules require it).
 
@@ -50,6 +51,16 @@ Depending on your choices and your region, Google may use this information to sh
 - **Android:** you can reset or delete your Advertising ID or opt out of ad personalization in your device settings (Settings › Privacy › Ads, or Google › Ads, depending on the device).
 - **iOS:** see section 3.
 
+## 2a. Game analytics (Google Analytics for Firebase)
+
+To improve the game, Squishy Block uses **Google Analytics for Firebase**, provided by Google. It collects:
+
+- **game events** we send, such as a run starting or ending (with its score, number of lines and length in seconds), finishing the tutorial, a new best score, and using a Fresh Set or Keep Playing;
+- **automatic usage data**, such as sessions, first open, app version, device model, operating system version, language and approximate location (country or region, derived from the IP address);
+- an **app instance ID**, a random identifier for this installation of the game (not your name, email or phone number). On Android it may be linked with the Advertising ID as described in section 2 if your ad choices allow it.
+
+We only see this information as aggregated reports. Google processes it under its own privacy policy (<https://policies.google.com/privacy>) and the Firebase privacy information (<https://firebase.google.com/support/privacy>). You can reset the Advertising ID or opt out of ad personalization in your device settings; uninstalling the game removes the app instance ID.
+
 ## 3. iOS: App Tracking Transparency
 
 On iPhone and iPad, the game asks for your permission through Apple's **App Tracking Transparency** prompt before the advertising identifier (IDFA) can be used to track you across apps and websites owned by other companies. If you choose **Ask App Not to Track**, the IDFA is not shared and ads remain non-tracking. You can change this at any time in **iOS Settings › Privacy & Security › Tracking**.
@@ -75,7 +86,7 @@ Squishy Block is a general-audience puzzle game and is **not directed at childre
 
 ## 7. Data sharing and sale
 
-We do not sell or rent personal information, and we do not share it with anyone, because we do not collect it. Information collected by Google AdMob is handled by Google as described in section 2.
+We do not sell or rent personal information. Information collected by Google AdMob and Google Analytics for Firebase is handled by Google as described in sections 2 and 2a.
 
 ## 8. Your rights
 
